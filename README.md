@@ -27,6 +27,8 @@ cpp-oop-parking-lot-copy-constructor/
 
 ## How to Build & Run
 
+Requires a C++17-compatible compiler (GCC 9+ or Clang 10+). No external libraries required — standard library only.
+
 ```bash
 g++ -std=c++17 -o parking_lot main.cpp parking_lot.cpp parking_spot.cpp vehicle.cpp
 ./parking_lot
@@ -35,17 +37,3 @@ g++ -std=c++17 -o parking_lot main.cpp parking_lot.cpp parking_spot.cpp vehicle.
 ## Why Copy Constructors Matter
 
 Forgetting to implement a deep copy constructor leads to two objects sharing the same heap memory — modifying one silently corrupts the other. This project demonstrates the problem and its solution.
-
-## Building
-
-Requires a C++17-compatible compiler (GCC 9+ or Clang 10+).
-
-```bash
-# Compile
-g++ -std=c++17 -O2 -Wall -o main main.cpp
-
-# Or with CMake (if CMakeLists.txt is present)
-cmake -B build && cmake --build build
-```
-
-No external libraries required — standard library only.
